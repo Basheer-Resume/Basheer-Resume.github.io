@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Basheer — DevOps Engineer (8 Years Total Experience)</title>
+  <style>
+    :root{
+      --bg:#0f172a;         /* slate-900 */
+      --card:#111827;       /* gray-900 */
+      --ink:#e5e7eb;        /* gray-200 */
+      --muted:#9ca3af;      /* gray-400 */
+      --accent:#22d3ee;     /* cyan-400 */
+      --chip:#1f2937;       /* gray-800 */
+      --border:#334155;     /* slate-700 */
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, "Helvetica Neue", Arial, "Apple Color Emoji","Segoe UI Emoji"; line-height:1.5}
+    a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--accent)}
+    .container{max-width:980px;margin:32px auto;padding:0 16px}
+    header{
+      background:linear-gradient(135deg, rgba(34,211,238,.15), rgba(99,102,241,.08));
+      border:1px solid var(--border);
+      padding:28px 24px;border-radius:18px;
+      display:grid;gap:10px
+    }
+    .name{font-size:34px;font-weight:800;letter-spacing:.3px}
+    .title{font-size:18px;color:var(--accent);font-weight:700}
+    .summary{color:var(--ink);max-width:80ch}
+    .contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+    .contact a, .contact span{
+      background:var(--chip); padding:8px 12px;border-radius:999px;border:1px solid var(--border);
+      font-size:14px; color:var(--ink)
+    }
+    main{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;margin-top:22px}
+    section{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:20px}
+    h2{margin:0 0 12px 0;font-size:16px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+    h3{margin:0;font-size:18px}
+    .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+    ul{margin:10px 0 0 18px;padding:0}
+    li{margin:6px 0}
+    .chips{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{background:var(--chip);border:1px solid var(--border);padding:6px 10px;border-radius:999px;font-size:13px}
+    .pill{background:transparent;border:1px dashed var(--border);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+    .feature{border:1px dashed var(--border);border-radius:14px;padding:12px}
+    .meta{color:var(--muted);font-size:13px}
+    .divider{height:1px;background:var(--border);margin:14px 0}
+    footer{margin:22px 0;color:var(--muted);font-size:12px;text-align:center}
+
+    /* Print tweaks */
+    @media print{
+      body{background:#fff;color:#111}
+      header, section{border-color:#ddd}
+      a{border-bottom:none}
+      .container{margin:0}
+      main{grid-template-columns:2fr 1fr}
+      .chip, .contact a, .contact span{border:1px solid #ddd;background:#fafafa;color:#111}
+    }
+
+    /* Small screens */
+    @media (max-width:840px){
+      main{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="name">Basheer</div>
+      <div class="title">DevOps Engineer — 4+ Years | Total Experience: 8 Years</div>
+      <p class="summary">
+        DevOps specialist with a strong foundation in Windows, VMware, Hyper-V, and enterprise backup technologies.
+        Currently enabling reliable, scalable delivery at Microsoft. Passionate about automation, CI/CD, platform
+        reliability, observability, and cloud-native operations.
+      </p>
+      <div class="contact">
+        <a href="tel:+917207946790">+91 7207946790</a>
+        <a href="mailto:Basheerahmad0509@gmail.com">Basheerahmad0509@gmail.com</a>
+        <span class="pill">Preferred locations: Hyderabad • Vizag • Bangalore • Pune</span>
+      </div>
+    </header>
+
+    <main>
+      <!-- LEFT COLUMN -->
+      <section>
+        <h2>Experience</h2>
+
+        <article>
+          <div class="row">
+            <h3>DevOps Engineer — Microsoft</h3>
+            <div class="meta">YYYY – Present</div>
+          </div>
+          <div class="meta">Location: India (Hybrid)</div>
+          <ul>
+            <li>Build and maintain CI/CD pipelines (Azure DevOps/GitHub Actions) for application and infrastructure releases.</li>
+            <li>Implement infrastructure as code using Terraform/ARM/Bicep; enforce policy guardrails and reusable modules.</li>
+            <li>Containerize workloads and run on AKS; standardize base images and admission policies.</li>
+            <li>Harden release quality with automated testing, security scans, and artifact provenance (SBOM, signed images).</li>
+            <li>Operate SRE practices: SLOs/SLIs, error budgets, runbooks, and blameless post-mortems; improve MTTR via better alerts.</li>
+          </ul>
+          <div class="divider"></div>
+        </article>
+
+        <article>
+          <div class="row">
+            <h3>Windows Administrator — IPsoft Global Solutions</h3>
+            <div class="meta">YYYY – YYYY</div>
+          </div>
+          <div class="meta">Location: India</div>
+          <ul>
+            <li>Administered Windows Server environments, Active Directory, Group Policy, and patching at scale.</li>
+            <li>Managed VMware vSphere and Hyper-V clusters: provisioning, HA/DRS, performance tuning, capacity planning.</li>
+            <li>Handled enterprise backup/restore operations and DR drills; improved backup success rates and RTO readiness.</li>
+            <li>Automated repetitive ops using PowerShell and scheduled jobs.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- RIGHT COLUMN -->
+      <section>
+        <h2>Core DevOps Capabilities</h2>
+        <div class="grid">
+          <div class="feature"><strong>CI/CD:</strong> trunk-based development, gated PRs, multi-stage releases, canary/blue-green.</div>
+          <div class="feature"><strong>IaC:</strong> Terraform, ARM/Bicep, modular patterns, policy-as-code, drift detection.</div>
+          <div class="feature"><strong>Containers:</strong> Docker, Kubernetes (AKS), Helm, supply-chain security.</div>
+          <div class="feature"><strong>Cloud:</strong> Azure core services, networking, identity, storage, monitoring.</div>
+          <div class="feature"><strong>Observability:</strong> metrics/logs/traces, dashboards, alerting, on-call hygiene.</div>
+          <div class="feature"><strong>Security:</strong> secrets management, SAST/DAST, dependency scanning, zero-trust basics.</div>
+          <div class="feature"><strong>Reliability:</strong> SLOs/SLIs, chaos testing basics, incident response, post-mortems.</div>
+          <div class="feature"><strong>Automation:</strong> scripting, pipelines, GitOps, self-service workflows.</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Key Technical Skills</h2>
+        <div class="chips">
+          <span class="chip">Azure DevOps</span>
+          <span class="chip">GitHub Actions</span>
+          <span class="chip">Terraform</span>
+          <span class="chip">Bicep / ARM</span>
+          <span class="chip">Docker</span>
+          <span class="chip">Kubernetes / AKS</span>
+          <span class="chip">Helm</span>
+          <span class="chip">Windows Server</span>
+          <span class="chip">Active Directory</span>
+          <span class="chip">PowerShell</span>
+          <span class="chip">VMware vSphere</span>
+          <span class="chip">Hyper-V</span>
+          <span class="chip">Backup & Restore</span>
+          <span class="chip">Monitoring & APM</span>
+          <span class="chip">SAST/DAST</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Selected Achievements</h2>
+        <ul>
+          <li>Standardized a reusable Terraform baseline with policy-as-code, improving environment consistency and reducing manual steps.</li>
+          <li>Introduced build/test/security gates in CI/CD, increasing release confidence and enabling faster, smaller deployments.</li>
+          <li>Containerized legacy services and migrated to AKS with Helm charts and least-privilege runtime settings.</li>
+          <li>Implemented actionable monitoring and on-call runbooks, improving incident response readiness.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Education & Certifications</h2>
+        <p class="meta">Add here (e.g., degree, Azure/AWS/Kubernetes certifications).</p>
+      </section>
+
+      <section>
+        <h2>Personal Details</h2>
+        <ul>
+          <li><strong>Name:</strong> Basheer</li>
+          <li><strong>Total Experience:</strong> 8 years (including 4+ years in DevOps)</li>
+          <li><strong>Preferred Work Locations:</strong> Hyderabad, Vizag, Bangalore, Pune</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      © Basheer — This resume is intended for career opportunities.
+    </footer>
+  </div>
+</body>
+</html>
